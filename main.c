@@ -33,15 +33,47 @@ int main() {
     */
 
 
-    char c;
-    c = getchar();
+    // char c;
+    // c = getchar();
 
-    while (c != '\n') {
-        putchar(c); 
-        c = getchar();        
+    // while (c != '\n') {
+    //     putchar(c); 
+    //     c = getchar();        
+    // }
+    // putchar('\n');
+
+    int a;
+    while (1)
+    {
+        printf("请输入成绩：");
+        scanf_s("%d", &a);
+        if (a<0||a>100)
+        {
+            printf("输入错误,\n");
+            continue;
+        }
+        if (a<=100&&a>=90)
+        {
+            printf("%d分 优秀\n", a);
+        }
+        else if (a<90&&a>=80)
+        {
+            printf("%d分 良好\n", a);
+        }
+        else if (a<80&&a>=70)
+        {
+            printf("%d分 中等\n", a);
+        }
+        else if (a<70&&a>=60)
+        {
+            printf("%d分 及格\n", a);
+        }
+        else
+        {
+            printf("%d分 不及格\n", a);
+        }
+
     }
-    putchar('\n');
-
     return 0;
 
 }
