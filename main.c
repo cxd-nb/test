@@ -42,38 +42,75 @@ int main() {
     // }
     // putchar('\n');
 
-    int a;
-    while (1)
-    {
-        printf("请输入成绩：");
-        scanf_s("%d", &a);
-        if (a<0||a>100)
-        {
-            printf("输入错误,\n");
-            continue;
-        }
-        if (a<=100&&a>=90)
-        {
-            printf("%d分 优秀\n", a);
-        }
-        else if (a<90&&a>=80)
-        {
-            printf("%d分 良好\n", a);
-        }
-        else if (a<80&&a>=70)
-        {
-            printf("%d分 中等\n", a);
-        }
-        else if (a<70&&a>=60)
-        {
-            printf("%d分 及格\n", a);
-        }
-        else
-        {
-            printf("%d分 不及格\n", a);
-        }
+    // int a;
+    // while (1)
+    // {
+    //     printf("请输入成绩：");
+    //     scanf_s("%d", &a);
+    //     if (a<0||a>100)
+    //     {
+    //         printf("输入错误,\n");
+    //         continue;
+    //     }
+    //     if (a<=100&&a>=90)
+    //     {
+    //         printf("%d分 优秀\n", a);
+    //     }
+    //     else if (a<90&&a>=80)
+    //     {
+    //         printf("%d分 良好\n", a);
+    //     }
+    //     else if (a<80&&a>=70)
+    //     {
+    //         printf("%d分 中等\n", a);
+    //     }
+    //     else if (a<70&&a>=60)
+    //     {
+    //         printf("%d分 及格\n", a);
+    //     }
+    //     else
+    //     {
+    //         printf("%d分 不及格\n", a);
+    //     }
 
+    // }
+    // const int n = 10;
+    // int x;
+    // int count[10];
+    // int i;
+
+    // for (i = 0; i < n; i++)
+    // {
+    //     count[i] = 0;
+    // }
+
+    // scanf("%d", &x);
+    // while(x!=-1){
+    //     if(x>=0&&x<=9)
+    //     {
+    //         count[x]++;
+    //     }
+    //     scanf("%d", &x);
+    // }
+    // for (i = 0; i < n; i++)
+    // {
+    //     printf("%d: %d\n", i, count[i]);
+    // }
+
+    int a[]={
+        [1] = 1,[2] = 2,6,7
+    };   
+
+    int j;
+
+    for (j = 0; j < 10; j++)
+    {
+        printf("%d: %d\n", j, a[j]);
     }
-    return 0;
+     
+    int i;
+
+
 
 }
+
