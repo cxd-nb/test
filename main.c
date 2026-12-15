@@ -97,18 +97,39 @@ int main() {
     //     printf("%d: %d\n", i, count[i]);
     // }
 
-    int a[]={
-        [1] = 1,[2] = 2,6,7
-    };   
+    // int a[]={
+    //     [1] = 1,[2] = 2,6,7
+    // };   
 
-    int j;
+    // int j;
 
-    for (j = 0; j < 10; j++)
-    {
-        printf("%d: %d\n", j, a[j]);
-    }
+    // for (j = 0; j < 10; j++)
+    // {
+    //     printf("%d: %d\n", j, a[j]);
+    // }
      
-    int i;
+    // int i;
+
+    printf("double:%d\n", sizeof(double));
+    printf("float:%d\n", sizeof(float));
+
+        struct Books
+    {
+    char  title[50];
+    char  author[50];
+    char  subject[100];
+    int   book_id;
+    } book={
+        .title="C语言程序设计",
+        .author="张三",
+        .subject="程序设计",
+        .book_id=1001
+    };
+
+    printf("title : %s\nauthor: %s\nsubject: %s\nbook_id: %d\n", book.title, book.author, book.subject, book.book_id);
+
+
+
 
 
 
