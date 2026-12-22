@@ -1,6 +1,16 @@
 # include <stdio.h>
 # include <math.h>
 
+void change(int *p,int *q)
+    {
+        int i = *p;
+        *p = *q;
+        *q = i;
+
+    }
+
+
+
 int main() {
     /*
     int a = 1;
@@ -110,28 +120,38 @@ int main() {
      
     // int i;
 
-    printf("double:%d\n", sizeof(double));
-    printf("float:%d\n", sizeof(float));
+    // printf("double:%d\n", sizeof(double));
+    // printf("float:%d\n", sizeof(float));
 
-        struct Books
-    {
-    char  title[50];
-    char  author[50];
-    char  subject[100];
-    int   book_id;
-    } book={
-        .title="C语言程序设计",
-        .author="张三",
-        .subject="程序设计",
-        .book_id=1001
-    };
+    //     struct Books
+    // {
+    // char  title[50];
+    // char  author[50];
+    // char  subject[100];
+    // int   book_id;
+    // } book={
+    //     .title="C语言程序设计",
+    //     .author="张三",
+    //     .subject="程序设计",
+    //     .book_id=1001
+    // };
 
-    printf("title : %s\nauthor: %s\nsubject: %s\nbook_id: %d\n", book.title, book.author, book.subject, book.book_id);
+    // printf("title : %s\nauthor: %s\nsubject: %s\nbook_id: %d\n", book.title, book.author, book.subject, book.book_id);
+
+    int a = 10;
+    int b = 20;
 
 
+    
 
+    printf("%d %d\n", a , b);
+    printf("%p %p\n", &a, &b);
 
-
-
+    change(&a,&b);
+    printf("%d %d\n", a , b);
+    printf("%p %p\n", &a, &b);
 }
+
+
+
 
