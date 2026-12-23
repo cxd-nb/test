@@ -138,18 +138,26 @@ int main() {
 
     // printf("title : %s\nauthor: %s\nsubject: %s\nbook_id: %d\n", book.title, book.author, book.subject, book.book_id);
 
-    int a = 10;
-    int b = 20;
+    // int a = 10;
+    // int b = 20;
 
 
     
 
-    printf("%d %d\n", a , b);
-    printf("%p %p\n", &a, &b);
+    // printf("%d %d\n", a , b);
+    // printf("%p %p\n", &a, &b);
 
-    change(&a,&b);
-    printf("%d %d\n", a , b);
-    printf("%p %p\n", &a, &b);
+    // change(&a,&b);
+    // printf("%d %d\n", a , b);
+    // printf("%p %p\n", &a, &b);
+
+    int a;
+    char c;
+    a = 1;
+    c = 'c';
+    a = a+1;
+    c+=a;
+    printf("a=%d,c=%c\n", a, c);
 }
 
 
